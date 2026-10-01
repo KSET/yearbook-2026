@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start yearbook Docker site",
+			"type": "shell",
+			"command": "docker",
+			"args": [
+				"compose",
+				"-f",
+				"client/docker-compose.yml",
+				"up",
+				"--build"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
