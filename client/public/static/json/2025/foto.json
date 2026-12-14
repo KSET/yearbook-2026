@@ -1,26 +1,216 @@
 [
   {
+    "firstName": "Foto",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/foto/foto_sekcijska.jpg",
+    "anchorHolder": "foto-sekcija"
+  },
+  {
+    "firstName": "Jana",
+    "lastName": "Anic",
+    "photo1": "/static/photos/2025/foto/foto_jana_anic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_jana_anic_back.jpg",
+    "displayName": "Jana Anić",
+    "quote": "Sve su mi omogućili!"
+  },
+  {
+    "firstName": "Andro",
+    "lastName": "Anic Milic",
+    "photo1": "/static/photos/2025/foto/foto_andro_anic_milic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_andro_anic_milic_back.jpg",
+    "displayName": "Andro Anić Milić",
+    "quote": "Can a white boy have some spice?"
+  },
+  {
+    "firstName": "Lea",
+    "lastName": "Balic",
+    "photo1": "/static/photos/2025/foto/foto_lea_balic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_lea_balic_back.jpg",
+    "displayName": "lea balić",
+    "quote": "go piss(at diplomski) girl"
+  },
+  {
+    "firstName": "Lara",
+    "lastName": "Bekic",
+    "photo1": "/static/photos/2025/foto/foto_lara_bekic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_lara_bekic_back.jpg",
+    "displayName": "Lara Bekić",
+    "quote": "I have a dream…"
+  },
+  {
+    "firstName": "Mihael",
+    "lastName": "Budec",
+    "photo1": "/static/photos/2025/foto/foto_mihael_budec.jpg",
+    "photo2": "/static/photos/2025/foto/foto_mihael_budec_back.jpg",
+    "displayName": "Mimi",
+    "quote": "Potrošilo se, općoj zabludi usprkos."
+  },
+  {
+    "firstName": "Tamara",
+    "lastName": "Coric",
+    "photo1": "/static/photos/2025/foto/foto_tamara_coric.jpg",
+    "photo2": "/static/photos/2025/foto/foto_tamara_coric_back.jpg",
+    "displayName": "Tamara Ćorić",
+    "quote": "I dalje gljivarim"
+  },
+  {
     "firstName": "Ana",
-    "lastName": "Horvat",
-    "photo1": "/static/photos/2025/foto/ana_horvat1.jpg",
-    "photo2": "/static/photos/2025/foto/ana_horvat2.jpg"
+    "lastName": "Marija Devcic",
+    "photo1": "/static/photos/2025/foto/foto_ana_marija_devcic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_ana_marija_devcic_back.jpg",
+    "displayName": "Ana Marija Devčić",
+    "quote": "In order to be number one, you have to be odd"
+  },
+  {
+    "firstName": "Paula",
+    "lastName": "Fanton",
+    "photo1": "/static/photos/2025/foto/foto_paula_fanton.jpg",
+    "photo2": "/static/photos/2025/foto/foto_paula_fanton_back.jpg",
+    "displayName": "Paula Fanton",
+    "quote": "molim jedan PAULAner"
   },
   {
     "firstName": "Marko",
-    "lastName": "Kovač",
-    "photo1": "/static/photos/2025/foto/marko_kovac1.jpg",
-    "photo2": "/static/photos/2025/foto/marko_kovac2.jpg"
+    "lastName": "Juric",
+    "photo1": "/static/photos/2025/foto/foto_marko_juric.jpg",
+    "photo2": "/static/photos/2025/foto/foto_marko_juric_back.jpg",
+    "displayName": "Marko Jurić",
+    "quote": "Bilace me pale"
   },
   {
-    "firstName": "Iva",
-    "lastName": "Babić",
-    "photo1": "/static/photos/2025/foto/iva_babic1.jpg",
-    "photo2": "/static/photos/2025/foto/iva_babic2.jpg"
+    "firstName": "Lucija",
+    "lastName": "Kis",
+    "photo1": "/static/photos/2025/foto/foto_lucija_kis.jpg",
+    "photo2": "/static/photos/2025/foto/foto_lucija_kis_back.jpg",
+    "displayName": "Lucija Kiš",
+    "quote": "Stvarno ne volim kišu"
   },
   {
-    "firstName": "Luka",
-    "lastName": "Perić",
-    "photo1": "/static/photos/2025/foto/luka_peric1.jpg",
-    "photo2": "/static/photos/2025/foto/luka_peric2.jpg"
+    "firstName": "Lucija",
+    "lastName": "Kostelac",
+    "photo1": "/static/photos/2025/foto/foto_lucija_kostelac.jpg",
+    "photo2": "/static/photos/2025/foto/foto_lucija_kostelac_back.jpg",
+    "displayName": "Lucija Kostelac",
+    "quote": "Kad ti život da limune naštrukaj si pelin"
+  },
+  {
+    "firstName": "Ela",
+    "lastName": "Kumer",
+    "photo1": "/static/photos/2025/foto/foto_ela_kumer.jpg",
+    "photo2": "/static/photos/2025/foto/foto_ela_kumer_back.jpg",
+    "displayName": "Ela Kumer",
+    "quote": "ALLORA"
+  },
+  {
+    "firstName": "Josipa",
+    "lastName": "Lesic",
+    "photo1": "/static/photos/2025/foto/foto_josipa_lesic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_josipa_lesic_back.jpg",
+    "displayName": "Josipa Lešić - nemam KSET nadimak, ali prije su me zvali Joža",
+    "quote": "Bojler mi ima mood swingove."
+  },
+  {
+    "firstName": "Maći",
+    "lastName": "",
+    "photo1": "/static/photos/2025/foto/foto_maci.jpg",
+    "photo2": "/static/photos/2025/foto/foto_maci_back.jpg",
+    "displayName": "Maći / Đurđa",
+    "quote": "Mala prošla je tu regrutaciju, zna da došla je na duplu penetraciju"
+  },
+  {
+    "firstName": "Ana",
+    "lastName": "Madunic",
+    "photo1": "/static/photos/2025/foto/foto_ana_madunic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_ana_madunic_back.jpg",
+    "displayName": "Ana Madunić",
+    "quote": "Nemam problema s ljutnjom. Mi smo prijateljice."
+  },
+  {
+    "firstName": "Nubi",
+    "lastName": "",
+    "photo1": "/static/photos/2025/foto/foto_nubi.jpg",
+    "photo2": "/static/photos/2025/foto/foto_nubi_back.jpg",
+    "displayName": "Nubi dođi ovamo",
+    "quote": "Kokain i zlatan lanac, klasičan Balkanac"
+  },
+  {
+    "firstName": "Katarina",
+    "lastName": "Pavic",
+    "photo1": "/static/photos/2025/foto/foto_katarina_pavic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_katarina_pavic_back.jpg",
+    "displayName": "Katarina Pavić",
+    "quote": "Ako vidite mene, objektiv vidi vas."
+  },
+  {
+    "firstName": "Enia",
+    "lastName": "Pecnjak",
+    "photo1": "/static/photos/2025/foto/foto_enia_pecnjak.jpg",
+    "photo2": "/static/photos/2025/foto/foto_enia_pecnjak_back.jpg",
+    "displayName": "Enia",
+    "quote": "Mene ne krasi odelo, kravata, svuda u treši Enia je mama"
+  },
+  {
+    "firstName": "Katarina",
+    "lastName": "Pesic",
+    "photo1": "/static/photos/2025/foto/foto_katarina_pesic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_katarina_pesic_back.jpg",
+    "displayName": "dvatarina",
+    "quote": "baviti se strukom ili fotografijom??"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Pirovic",
+    "photo1": "/static/photos/2025/foto/foto_lovro_pirovic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_lovro_pirovic_back.jpg",
+    "displayName": "Lovro Pirović",
+    "quote": "Skinite se do pasa i dođite do mene"
+  },
+  {
+    "firstName": "Vedran",
+    "lastName": "Radovanovic",
+    "photo1": "/static/photos/2025/foto/foto_vedran_radovanovic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_vedran_radovanovic_back.jpg",
+    "displayName": "Vedran \"Veco\" Radovanović",
+    "quote": "Polako se spušta noć, teletabisi moraju poć"
+  },
+  {
+    "firstName": "Dragana",
+    "lastName": "Raic",
+    "photo1": "/static/photos/2025/foto/foto_dragana_raic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_dragana_raic_back.jpg",
+    "displayName": "Dragana.",
+    "quote": "🔥"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Sviben",
+    "photo1": "/static/photos/2025/foto/foto_filip_sviben.jpg",
+    "photo2": "/static/photos/2025/foto/foto_filip_sviben_back.jpg",
+    "displayName": "Filip Dvilip Sviben",
+    "quote": "Pre star sam za ovo"
+  },
+  {
+    "firstName": "Martina",
+    "lastName": "Sola",
+    "photo1": "/static/photos/2025/foto/foto_martina_sola.jpg",
+    "photo2": "/static/photos/2025/foto/foto_martina_sola_back.jpg",
+    "displayName": "martina šola",
+    "quote": "bazgin gin"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Trbara",
+    "photo1": "/static/photos/2025/foto/foto_filip_trbara.jpg",
+    "photo2": "/static/photos/2025/foto/foto_filip_trbara_back.jpg",
+    "displayName": "Filip Trbara",
+    "quote": "Ja nisam poštar, ja sam dostavljač"
+  },
+  {
+    "firstName": "Ema",
+    "lastName": "Vlajcevic",
+    "photo1": "/static/photos/2025/foto/foto_ema_vlajcevic.jpg",
+    "photo2": "/static/photos/2025/foto/foto_ema_vlajcevic_back.jpg",
+    "displayName": "Ema Vlajčević",
+    "quote": "Vječno u \"a kada će kolor kemija\" fazi"
   }
 ]

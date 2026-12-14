@@ -34,13 +34,22 @@
       "dramska",
       "foto",
       "glazbena",
-      "pi",
+      "pijandure",
       "racunarska",
-      "tech",
+      "tehnicka",
       "video"
     ],
     "2025": [
-      "foto"
+      "bike",
+      "disco",
+      "dramska",
+      "foto",
+      "glazbena",
+      "media",
+      "pijandure",
+      "racunarska",
+      "tehnicka",
+      "video"
     ]
   }
 }

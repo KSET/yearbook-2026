@@ -1,0 +1,152 @@
+[
+  {
+    "firstName": "Tehnička",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/tehnicka/tech_sekcijska.jpg",
+    "anchorHolder": "tehnicka-sekcija"
+  },
+  {
+    "firstName": "Karlo",
+    "lastName": "Cavor",
+    "photo1": "/static/photos/2025/tehnicka/tech_karlo_cavor.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_karlo_cavor_back.jpg",
+    "displayName": "Karlo \"Krtek\" Cavor",
+    "quote": "Nauči da nekad u životu treba reći NE!"
+  },
+  {
+    "firstName": "Luka",
+    "lastName": "Cundekovic",
+    "photo1": "/static/photos/2025/tehnicka/tech_luka_cundekovic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_luka_cundekovic_back.jpg",
+    "displayName": "Luka Cundeković",
+    "quote": "Šegrt"
+  },
+  {
+    "firstName": "Antonio",
+    "lastName": "Cicak",
+    "photo1": "/static/photos/2025/tehnicka/tech_antonio_cicak.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_antonio_cicak_back.jpg",
+    "displayName": "Čiča",
+    "quote": "Čiča miča gotova je priča...."
+  },
+  {
+    "firstName": "Ante",
+    "lastName": "Filipovic",
+    "photo1": "/static/photos/2025/tehnicka/tech_ante_filipovic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_ante_filipovic_back.jpg",
+    "displayName": "Ante Filipović",
+    "quote": "Napokon legalan"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Kovacic",
+    "photo1": "/static/photos/2025/tehnicka/tech_lovro_kovacic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_lovro_kovacic_back.jpg",
+    "displayName": "Lovro Kovačić",
+    "quote": "E da si pravi…. a nisi…"
+  },
+  {
+    "firstName": "Zoe",
+    "lastName": "Lisak",
+    "photo1": "/static/photos/2025/tehnicka/tech_zoe_lisak.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_zoe_lisak_back.jpg",
+    "displayName": "Zoe Lisak",
+    "quote": "Tech: Imam piljevine u čizmama."
+  },
+  {
+    "firstName": "Kristina",
+    "lastName": "Ljubas",
+    "photo1": "/static/photos/2025/tehnicka/tech_kristina_ljubas.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_kristina_ljubas_back.jpg",
+    "displayName": "Kristina Ljubas",
+    "quote": "Accident final boss"
+  },
+  {
+    "firstName": "Ante",
+    "lastName": "Mrkonjic",
+    "photo1": "/static/photos/2025/tehnicka/tech_ante_mrkonjic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_ante_mrkonjic_back.jpg",
+    "displayName": "Ante Mrkonjić",
+    "quote": "\"We evolve beyond the person that we were a minute before. Little by little, we advance a bit further with each turn. That's how a drill works!\""
+  },
+  {
+    "firstName": "Mia",
+    "lastName": "Peris",
+    "photo1": "/static/photos/2025/tehnicka/tech_mia_peris.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_mia_peris_back.jpg",
+    "displayName": "Mia Periš (Rišpe)",
+    "quote": "aj lola @miiyaxx#eune"
+  },
+  {
+    "firstName": "Borna",
+    "lastName": "Pongrac",
+    "photo1": "/static/photos/2025/tehnicka/tech_borna_pongrac.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_borna_pongrac_back.jpg",
+    "displayName": "Borna",
+    "quote": "Lowkey kinda goated faks iskreno"
+  },
+  {
+    "firstName": "Maria",
+    "lastName": "Poslek",
+    "photo1": "/static/photos/2025/tehnicka/tech_maria_poslek.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_maria_poslek_back.jpg",
+    "displayName": "Maria Poslek",
+    "quote": "Cirkus."
+  },
+  {
+    "firstName": "Mara",
+    "lastName": "Simanic",
+    "photo1": "/static/photos/2025/tehnicka/tech_mara_simanic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_mara_simanic_back.jpg",
+    "displayName": "Mara Simanić",
+    "quote": "Ajmo prvo napravit posao pa onda promislit"
+  },
+  {
+    "firstName": "Domagoj",
+    "lastName": "Sokol",
+    "photo1": "/static/photos/2025/tehnicka/tech_domagoj_sokol.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_domagoj_sokol_back.jpg",
+    "displayName": "Domagoj Sokol",
+    "quote": "Jednog dana ću doć i reć: \"Jebeš sve, ja volim iskopčane koncerte\""
+  },
+  {
+    "firstName": "Petra",
+    "lastName": "Suman",
+    "photo1": "/static/photos/2025/tehnicka/tech_petra_suman.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_petra_suman_back.jpg",
+    "displayName": "Petra Suman",
+    "quote": "Mjeri jednom reži triput"
+  },
+  {
+    "firstName": "Roko",
+    "lastName": "Simic",
+    "photo1": "/static/photos/2025/tehnicka/tech_roko_simic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_roko_simic_back.jpg",
+    "displayName": "Roko Šimić i Roko Šimić",
+    "quote": "Sve se može na silu, \nako silu koristiš pametno"
+  },
+  {
+    "firstName": "Suzana",
+    "lastName": "Skrabalo",
+    "photo1": "/static/photos/2025/tehnicka/tech_suzana_skrabalo.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_suzana_skrabalo_back.jpg",
+    "displayName": "suzana",
+    "quote": "ok cure\njedna po jedna prosim vas"
+  },
+  {
+    "firstName": "Barbara",
+    "lastName": "Surbek",
+    "photo1": "/static/photos/2025/tehnicka/tech_barbara_surbek.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_barbara_surbek_back.jpg",
+    "displayName": "Barbara Šurbek",
+    "quote": "live laugh love"
+  },
+  {
+    "firstName": "Janja",
+    "lastName": "Vukovic",
+    "photo1": "/static/photos/2025/tehnicka/tech_janja_vukovic.jpg",
+    "photo2": "/static/photos/2025/tehnicka/tech_janja_vukovic_back.jpg",
+    "displayName": "Janja Vuković",
+    "quote": "Lav se ne zamaruje citatom"
+  }
+]

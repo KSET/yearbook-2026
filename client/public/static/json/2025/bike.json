@@ -1,0 +1,112 @@
+[
+  {
+    "firstName": "Bike",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/bike/bajk_sekcijska.jpg",
+    "anchorHolder": "bike-sekcija"
+  },
+  {
+    "firstName": "Ivan",
+    "lastName": "Cundekovic",
+    "photo1": "/static/photos/2025/bike/bajk_ivan_cundekovic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_ivan_cundekovic_back.jpg",
+    "displayName": "Ivan Željko Cundeković",
+    "quote": "Ovo mleko me vozi kao benga po snegu"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Belina",
+    "photo1": "/static/photos/2025/bike/bajk_filip_belina.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_filip_belina_back.jpg",
+    "displayName": "Belina",
+    "quote": "Uz sva dolje pitanja zaboravio sam na citat"
+  },
+  {
+    "firstName": "Josip",
+    "lastName": "Budimir",
+    "photo1": "/static/photos/2025/bike/bajk_josip_budimir.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_josip_budimir_back.jpg",
+    "displayName": "Straža",
+    "quote": "Pipl mast trast as!"
+  },
+  {
+    "firstName": "Mislav",
+    "lastName": "Cifrek",
+    "photo1": "/static/photos/2025/bike/bajk_mislav_cifrek.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_mislav_cifrek_back.jpg",
+    "displayName": "Mislav Cifrek",
+    "quote": "Kad su ti radili novu osobnu, jesu ti bušili staru?"
+  },
+  {
+    "firstName": "Nikola",
+    "lastName": "Curic",
+    "photo1": "/static/photos/2025/bike/bajk_nikola_curic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_nikola_curic_back.jpg",
+    "displayName": "Nikola Curić",
+    "quote": "Vozim samo visoko!"
+  },
+  {
+    "firstName": "Josip",
+    "lastName": "Duvnjak",
+    "photo1": "/static/photos/2025/bike/bajk_josip_duvnjak.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_josip_duvnjak_back.jpg",
+    "displayName": "Josip Duvnjak",
+    "quote": "mast je moja strast"
+  },
+  {
+    "firstName": "Ana",
+    "lastName": "Gasparovic",
+    "photo1": "/static/photos/2025/bike/bajk_ana_gasparovic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_ana_gasparovic_back.jpg",
+    "displayName": "Ana Gašparović",
+    "quote": "Gaudeamus igitur, iuvenes dum sumus."
+  },
+  {
+    "firstName": "Mihael",
+    "lastName": "Nosil",
+    "photo1": "/static/photos/2025/bike/bajk_mihael_nosil.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_mihael_nosil_back.jpg",
+    "displayName": "Miha",
+    "quote": "Samo pijem i duvam, fukso, pijem i duvam, fukso"
+  },
+  {
+    "firstName": "Ivan",
+    "lastName": "Pirsljin",
+    "photo1": "/static/photos/2025/bike/bajk_ivan_pirsljin.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_ivan_pirsljin_back.jpg",
+    "displayName": "Ivan(Piršlin) z Čazme",
+    "quote": "Oduvik se vozin po propisima"
+  },
+  {
+    "firstName": "Toni",
+    "lastName": "Polanec",
+    "photo1": "/static/photos/2025/bike/bajk_toni_polanec.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_toni_polanec_back.jpg",
+    "displayName": "Toni",
+    "quote": "Taman stigo"
+  },
+  {
+    "firstName": "Jakov",
+    "lastName": "Salmic",
+    "photo1": "/static/photos/2025/bike/bajk_jakov_salmic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_jakov_salmic_back.jpg",
+    "displayName": "Jakov Salmić",
+    "quote": "Bolje ispasti budala, nego ispasti iz vlaka"
+  },
+  {
+    "firstName": "Ivan",
+    "lastName": "Vlahovic",
+    "photo1": "/static/photos/2025/bike/bajk_ivan_vlahovic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_ivan_vlahovic_back.jpg",
+    "displayName": "Ivan Vlahović",
+    "quote": "zamastio sam stvar"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Vucetic",
+    "photo1": "/static/photos/2025/bike/bajk_lovro_vucetic.jpg",
+    "photo2": "/static/photos/2025/bike/bajk_lovro_vucetic_back.jpg",
+    "displayName": "Lovro Vučetić",
+    "quote": "Rutina tebe radi baš, opet teretana, mene seks, belo, pare, kola i kafana"
+  }
+]

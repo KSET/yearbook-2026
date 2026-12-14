@@ -1,0 +1,192 @@
+[
+  {
+    "firstName": "Glazbena",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/glazbena/glazbena_sekcijska.jpg",
+    "anchorHolder": "glazbena-sekcija"
+  },
+  {
+    "firstName": "Mislav",
+    "lastName": "Matic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_mislav_matic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_mislav_matic_back.jpg",
+    "displayName": "Mislav Matić",
+    "quote": "kasap iz ******"
+  },
+  {
+    "firstName": "Petar",
+    "lastName": "Bajsic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_petar_bajsic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_petar_bajsic_back.jpg",
+    "displayName": "bajs",
+    "quote": "Ja sam tu bicikom"
+  },
+  {
+    "firstName": "Klea",
+    "lastName": "Baresic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_klea_baresic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_klea_baresic_back.jpg",
+    "displayName": "Klea",
+    "quote": "Tvoja majka mi ne stane ni na 3 universa"
+  },
+  {
+    "firstName": "Patrik",
+    "lastName": "Blaskovic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_patrik_blaskovic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_patrik_blaskovic_back.jpg",
+    "displayName": "Blaž",
+    "quote": "Bacite me vukovima, vratit ću se trudan."
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "Borčić Toth",
+    "photo1": "/static/photos/2025/glazbena/glazbena_daniel_borcic_toth.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_daniel_borcic_toth_back.jpg",
+    "displayName": "Daniel Borčić Toth/ Sačmo/ Huba",
+    "quote": "Džaba široka malena kad su muda ramena"
+  },
+  {
+    "firstName": "Marko",
+    "lastName": "Bosnjak",
+    "photo1": "/static/photos/2025/glazbena/glazbena_marko_bosnjak.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_marko_bosnjak_back.jpg",
+    "displayName": "Marko Bošnjak",
+    "quote": "fora je ova ksekta"
+  },
+  {
+    "firstName": "Adrian",
+    "lastName": "Buric",
+    "photo1": "/static/photos/2025/glazbena/glazbena_adrian_buric.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_adrian_buric_back.jpg",
+    "displayName": "Adrian Burić (Chocco Loco)",
+    "quote": "Imam kornjaču u džepu koja jede opuške"
+  },
+  {
+    "firstName": "Ivan",
+    "lastName": "Domjanovic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_ivan_domjanovic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_ivan_domjanovic_back.jpg",
+    "displayName": "Ivan Domjanović",
+    "quote": "Pumpam, pumpam svaki dan, znam da nisam normalan"
+  },
+  {
+    "firstName": "Marijeta",
+    "lastName": "Dugopoljac",
+    "photo1": "/static/photos/2025/glazbena/glazbena_marijeta_dugopoljac.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_marijeta_dugopoljac_back.jpg",
+    "displayName": "Marijeta Dugopoljac",
+    "quote": "Nova sam, nemam internu foru za napisat"
+  },
+  {
+    "firstName": "Ena",
+    "lastName": "Dvojak",
+    "photo1": "/static/photos/2025/glazbena/glazbena_ena_dvojak.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_ena_dvojak_back.jpg",
+    "displayName": "ena dvojak",
+    "quote": "imali smo i većih problema"
+  },
+  {
+    "firstName": "Karlo",
+    "lastName": "Flegar",
+    "photo1": "/static/photos/2025/glazbena/glazbena_karlo_flegar.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_karlo_flegar_back.jpg",
+    "displayName": "Karlo Flegar / Flegi",
+    "quote": "Od 69 razloga za život, 67 su mi alkohol."
+  },
+  {
+    "firstName": "Fran",
+    "lastName": "Halambek",
+    "photo1": "/static/photos/2025/glazbena/glazbena_fran_halambek.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_fran_halambek_back.jpg",
+    "displayName": "Fran Halambek",
+    "quote": "Dobro je sve"
+  },
+  {
+    "firstName": "Nikola",
+    "lastName": "Kauzljar",
+    "photo1": "/static/photos/2025/glazbena/glazbena_nikola_kauzljar.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_nikola_kauzljar_back.jpg",
+    "displayName": "Nidžo",
+    "quote": "Koka niđe, niđe koke, niđe koke, koka niđe"
+  },
+  {
+    "firstName": "Lucija",
+    "lastName": "Kordic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_lucija_kordic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_lucija_kordic_back.jpg",
+    "displayName": "luce",
+    "quote": "jednom nogom u grobu, drugom na kori od banane"
+  },
+  {
+    "firstName": "Lobel",
+    "lastName": "Kotnik",
+    "photo1": "/static/photos/2025/glazbena/glazbena_lobel_kotnik.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_lobel_kotnik_back.jpg",
+    "displayName": "Lobel Kotnik",
+    "quote": "Sifilis je najkup spolna bolest"
+  },
+  {
+    "firstName": "Leonardo",
+    "lastName": "Marinovic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_leonardo_marinovic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_leonardo_marinovic_back.jpg",
+    "displayName": "Leonardo Marinović",
+    "quote": "Sviranje gitare je jedina stvar u kojoj sam ikada bio dobar, a jako loše sviram gitaru"
+  },
+  {
+    "firstName": "Juraj",
+    "lastName": "Markulin",
+    "photo1": "/static/photos/2025/glazbena/glazbena_juraj_markulin.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_juraj_markulin_back.jpg",
+    "displayName": "Juraj",
+    "quote": "Tvoja ytara"
+  },
+  {
+    "firstName": "Lovre",
+    "lastName": "Mate",
+    "photo1": "/static/photos/2025/glazbena/glazbena_lovre_mate.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_lovre_mate_back.jpg",
+    "displayName": "Lovre Maté (nemojte me zvat mate pliz, overused af)",
+    "quote": "Opusti se i uživaj u letu"
+  },
+  {
+    "firstName": "Matija",
+    "lastName": "Petrovic Posavec",
+    "photo1": "/static/photos/2025/glazbena/glazbena_matija_petrovic_posavec.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_matija_petrovic_posavec_back.jpg",
+    "displayName": "Matija",
+    "quote": "Pivo u hidri"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Srdic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_filip_srdic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_filip_srdic_back.jpg",
+    "displayName": "Filip Srdić - FS",
+    "quote": "Nesigurnost na radu"
+  },
+  {
+    "firstName": "Mia",
+    "lastName": "Izabela Strazanac",
+    "photo1": "/static/photos/2025/glazbena/glazbena_mia_izabela_strazanac.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_mia_izabela_strazanac_back.jpg",
+    "displayName": "Mia Izabela Stražanac",
+    "quote": "Tu je uje"
+  },
+  {
+    "firstName": "Mihael",
+    "lastName": "Suman",
+    "photo1": "/static/photos/2025/glazbena/glazbena_mihael_suman.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_mihael_suman_back.jpg",
+    "displayName": "Mihael Suman",
+    "quote": "Danas jesi, sutra ko zna gdje si"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Urlic",
+    "photo1": "/static/photos/2025/glazbena/glazbena_lovro_urlic.jpg",
+    "photo2": "/static/photos/2025/glazbena/glazbena_lovro_urlic_back.jpg",
+    "displayName": "Lovro Urlić",
+    "quote": "Neka vide svi u mraku, najjača si na TikTaku"
+  }
+]

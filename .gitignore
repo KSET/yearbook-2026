@@ -2,3 +2,6 @@
 .env.local
 node_modules/
 vendor/
+
+# Raw 2025 photos + PDFs (source for scripts/2025/import_2025.py, not served)
+client/raw/

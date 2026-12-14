@@ -8,7 +8,11 @@ interface Member {
   photo?: string;   // carousel item (single photo per member)
   photo1?: string;  // flip-enabled carousel item - front
   photo2?: string;  // flip-enabled carousel item - back
+  displayName?: string; // name shown under the front photo (2025: as people wrote it themselves)
 }
+
+// Same look as older years ("quote"), but don't double up if people already quoted themselves.
+const withQuotes = (quote: string) => (/^["“„]/.test(quote) ? quote : `"${quote}"`);
 
 interface GalleryProps {
   members: Member[];
@@ -18,7 +22,10 @@ interface GalleryProps {
 const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [flippedCards, setFlippedCards] = useState<Set<number>>(new Set());
-  const isFlipMode = year === "2025";
+  // Cards with a back side (photo2) flip on click; anything else (e.g. group photos) is a plain slide.
+  const hasBack = (member: Member) => Boolean(member.photo1 && member.photo2);
+  // 2025 photos already carry everything, so no name/quote caption over them.
+  const showCaption = year !== "2025";
 
   const toggleFlip = (index: number) => {
     setFlippedCards(prev => {
@@ -79,7 +86,7 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
             key={index}
             className={`carousel-item ${index === currentIndex ? 'active' : ''}`}
           >
-            {isFlipMode ? (
+            {hasBack(member) ? (
               <div
                 className="flip-carousel-item"
                 onClick={() => toggleFlip(index)}
@@ -88,8 +95,14 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
                   <div className="flip-front">
                     <img
                       src={member.photo1}
-                      alt={member.firstName ? `${member.firstName} ${member.lastName}` : 'Flip photo front'}
+                      alt={member.displayName ?? `${member.firstName} ${member.lastName}`}
                     />
+                    {(member.displayName || member.quote) && (
+                      <div className="carousel-caption member-caption flip-caption">
+                        {member.displayName && <h2>{member.displayName}</h2>}
+                        {member.quote && <h4>{withQuotes(member.quote)}</h4>}
+                      </div>
+                    )}
                   </div>
                   <div className="flip-back">
                     <img
@@ -106,11 +119,11 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
                   src={member.photo}
                   alt={`${member.firstName} ${member.lastName}`}
                 />
-                <div className="carousel-caption d-none d-md-block member-caption">
+                {showCaption && <div className="carousel-caption d-none d-md-block member-caption">
                   <h2>{member.firstName} {member.lastName}</h2>
                   {member.quote && <h4>"{member.quote}"</h4>}
                   {member.mostLikely && <h5>{member.mostLikely}</h5>}
-                </div>
+                </div>}
               </>
             )}
           </div>

@@ -1,0 +1,136 @@
+[
+  {
+    "firstName": "Video",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/video/video_sekcijska.jpg",
+    "anchorHolder": "video-sekcija"
+  },
+  {
+    "firstName": "Marijan",
+    "lastName": "Balic",
+    "photo1": "/static/photos/2025/video/video_marijan_balic.jpg",
+    "photo2": "/static/photos/2025/video/video_marijan_balic_back.jpg",
+    "displayName": "Marijan Balić",
+    "quote": "Posle stenje, moli, u pomoć ti Pljugu zovi"
+  },
+  {
+    "firstName": "Ria",
+    "lastName": "Bozicek",
+    "photo1": "/static/photos/2025/video/video_ria_bozicek.jpg",
+    "photo2": "/static/photos/2025/video/video_ria_bozicek_back.jpg",
+    "displayName": "Ria",
+    "quote": "Lp"
+  },
+  {
+    "firstName": "Jadran",
+    "lastName": "Dragovic",
+    "photo1": "/static/photos/2025/video/video_jadran_dragovic.jpg",
+    "photo2": "/static/photos/2025/video/video_jadran_dragovic_back.jpg",
+    "displayName": "Jadran Dragović",
+    "quote": "\"\"\"\"You miss 100% of the shots you don't take. -Wayne Gretzky\" - Michael Scott\" - Ruben Finderle\" - Jadran Dragović\""
+  },
+  {
+    "firstName": "Ruben",
+    "lastName": "Finderle",
+    "photo1": "/static/photos/2025/video/video_ruben_finderle.jpg",
+    "photo2": "/static/photos/2025/video/video_ruben_finderle_back.jpg",
+    "displayName": "Ruben Finderle",
+    "quote": "Svakim danom sve sam dalje od Božjeg spasenja."
+  },
+  {
+    "firstName": "Nikola",
+    "lastName": "Glavak",
+    "photo1": "/static/photos/2025/video/video_nikola_glavak.jpg",
+    "photo2": "/static/photos/2025/video/video_nikola_glavak_back.jpg",
+    "displayName": "Nikola Glavak",
+    "quote": "Posle stenji, moli, u pomoć ti Pljugu zovi"
+  },
+  {
+    "firstName": "Michelle",
+    "lastName": "Glibota",
+    "photo1": "/static/photos/2025/video/video_michelle_glibota.jpg",
+    "photo2": "/static/photos/2025/video/video_michelle_glibota_back.jpg",
+    "displayName": "michelle glibota",
+    "quote": "Lipo moje makarsko more,\nNeću te zaboravit moć'\nJer su tvoje najlipše zore,\nJer je tvoja najlipša noć"
+  },
+  {
+    "firstName": "Doria",
+    "lastName": "Herceg",
+    "photo1": "/static/photos/2025/video/video_doria_herceg.jpg",
+    "photo2": "/static/photos/2025/video/video_doria_herceg_back.jpg",
+    "displayName": "Doria",
+    "quote": "Htjela sam bit Glinda, al nisam imala niš rozo"
+  },
+  {
+    "firstName": "Iva",
+    "lastName": "Jauk",
+    "photo1": "/static/photos/2025/video/video_iva_jauk.jpg",
+    "photo2": "/static/photos/2025/video/video_iva_jauk_back.jpg",
+    "displayName": "Iva Jauk",
+    "quote": "Pa je radilo na kardio dok je skijala"
+  },
+  {
+    "firstName": "Jan",
+    "lastName": "Komericki",
+    "photo1": "/static/photos/2025/video/video_jan_komericki.jpg",
+    "photo2": "/static/photos/2025/video/video_jan_komericki_back.jpg",
+    "displayName": "Jan \"Janko\" Komerički",
+    "quote": "Jel treba furat stvari?"
+  },
+  {
+    "firstName": "Martina",
+    "lastName": "Makek",
+    "photo1": "/static/photos/2025/video/video_martina_makek.jpg",
+    "photo2": "/static/photos/2025/video/video_martina_makek_back.jpg",
+    "displayName": "Martiner (Martina Makek)",
+    "quote": "Deset babica kilavo dete"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Raguz",
+    "photo1": "/static/photos/2025/video/video_lovro_raguz.jpg",
+    "photo2": "/static/photos/2025/video/video_lovro_raguz_back.jpg",
+    "displayName": "Lovro Raguž",
+    "quote": "najnaporniji"
+  },
+  {
+    "firstName": "Teodor",
+    "lastName": "Tintor",
+    "photo1": "/static/photos/2025/video/video_teodor_tintor.jpg",
+    "photo2": "/static/photos/2025/video/video_teodor_tintor_back.jpg",
+    "displayName": "Teodor Tintor",
+    "quote": "Onog trenutka kad kupiš BMW-a, ti si u kuću doveo bar dva narkomana, znači, on je ravnopravan član porodice koji je narkoman"
+  },
+  {
+    "firstName": "Roko",
+    "lastName": "Tojcic",
+    "photo1": "/static/photos/2025/video/video_roko_tojcic.jpg",
+    "photo2": "/static/photos/2025/video/video_roko_tojcic_back.jpg",
+    "displayName": "Roko Tojčić",
+    "quote": "Mnogima sam zamjena, ali Knin nikada necu zamijeniti // podcitat \"Ovo sam pisao dok sam srao.\""
+  },
+  {
+    "firstName": "Bruno",
+    "lastName": "Vladislovic",
+    "photo1": "/static/photos/2025/video/video_bruno_vladislovic.jpg",
+    "photo2": "/static/photos/2025/video/video_bruno_vladislovic_back.jpg",
+    "displayName": "Bruno Vladislović",
+    "quote": "Besplatan upad za plave! Jeste normalni?"
+  },
+  {
+    "firstName": "Rita",
+    "lastName": "Vukusic",
+    "photo1": "/static/photos/2025/video/video_rita_vukusic.jpg",
+    "photo2": "/static/photos/2025/video/video_rita_vukusic_back.jpg",
+    "displayName": "Rita Vukušić",
+    "quote": "Ja saN iz Makarske"
+  },
+  {
+    "firstName": "Irma",
+    "lastName": "Zecevic",
+    "photo1": "/static/photos/2025/video/video_irma_zecevic.jpg",
+    "photo2": "/static/photos/2025/video/video_irma_zecevic_back.jpg",
+    "displayName": "Irma Zečević",
+    "quote": "Nebitno ko si jer odjebem ja i top modela"
+  }
+]

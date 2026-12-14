@@ -1,0 +1,136 @@
+[
+  {
+    "firstName": "Računarska",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/racunarska/comp_sekcijska.jpg",
+    "anchorHolder": "racunarska-sekcija"
+  },
+  {
+    "firstName": "Pavle",
+    "lastName": "Ergovic",
+    "photo1": "/static/photos/2025/racunarska/comp_pavle_ergovic.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_pavle_ergovic_back.jpg",
+    "displayName": "Pavle Ergović",
+    "quote": "IDEEE GAAS"
+  },
+  {
+    "firstName": "Matej",
+    "lastName": "Božac",
+    "photo1": "/static/photos/2025/racunarska/comp_matej_bozac.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_matej_bozac_back.jpg",
+    "displayName": "Matej Božac",
+    "quote": "Lovom da te polivam, da te vozim kolima, auto demoliram, za Insta snimam te"
+  },
+  {
+    "firstName": "Marin",
+    "lastName": "Capan",
+    "photo1": "/static/photos/2025/racunarska/comp_marin_capan.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_marin_capan_back.jpg",
+    "displayName": "PITAJA",
+    "quote": "GLASNI NARANČASTI ČLAN"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Divald",
+    "photo1": "/static/photos/2025/racunarska/comp_filip_divald.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_filip_divald_back.jpg",
+    "displayName": "Fico/Ficho",
+    "quote": "Pentestam ti mamu (a i tatu ) >:3"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Gacina",
+    "photo1": "/static/photos/2025/racunarska/comp_lovro_gacina.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_lovro_gacina_back.jpg",
+    "displayName": "Lovro Gaćina",
+    "quote": "Nešto nešto tvoja stara nešto nešto"
+  },
+  {
+    "firstName": "Josip",
+    "lastName": "Igrec",
+    "photo1": "/static/photos/2025/racunarska/comp_josip_igrec.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_josip_igrec_back.jpg",
+    "displayName": "Josil",
+    "quote": "U svakom gradu imam svoje oči, kuma i brata šaljem ja u zločin"
+  },
+  {
+    "firstName": "Katarina",
+    "lastName": "Ivankovic",
+    "photo1": "/static/photos/2025/racunarska/comp_katarina_ivankovic.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_katarina_ivankovic_back.jpg",
+    "displayName": "Katarina Ivanković (Kata)",
+    "quote": "Ubijam se kablom bežičnog interneta"
+  },
+  {
+    "firstName": "Ivor",
+    "lastName": "Karner Koruznjak",
+    "photo1": "/static/photos/2025/racunarska/comp_ivor_karner_koruznjak.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_ivor_karner_koruznjak_back.jpg",
+    "displayName": "Ivor Karner Koružnjak",
+    "quote": "Ja imam 5 eura sitno. Ti imaš 5 eura i sitnog. Mi nismo isti."
+  },
+  {
+    "firstName": "Kim",
+    "lastName": "",
+    "photo1": "/static/photos/2025/racunarska/comp_kim.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_kim_back.jpg",
+    "displayName": "Kim",
+    "quote": "Ma pile moje malo, znaš ti da ja nisam svako, sve bi na brzaka, znaš da ne radim to tako"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Makovec",
+    "photo1": "/static/photos/2025/racunarska/comp_lovro_makovec.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_lovro_makovec_back.jpg",
+    "displayName": "Lovro Makovec",
+    "quote": "Imam pitanje. Mogu li pitati?"
+  },
+  {
+    "firstName": "Gregor",
+    "lastName": "Mihaljevic",
+    "photo1": "/static/photos/2025/racunarska/comp_gregor_mihaljevic.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_gregor_mihaljevic_back.jpg",
+    "displayName": "Gregor \"Gregor 2\" Mihaljević",
+    "quote": "i use arch btw"
+  },
+  {
+    "firstName": "Borna",
+    "lastName": "Misetic",
+    "photo1": "/static/photos/2025/racunarska/comp_borna_misetic.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_borna_misetic_back.jpg",
+    "displayName": "Borna Mišetić / Miško / Bruno / Mr. Jumbo",
+    "quote": "Jeste li ikad sanjali ovog čovjeka?"
+  },
+  {
+    "firstName": "Jakov",
+    "lastName": "Ramljak",
+    "photo1": "/static/photos/2025/racunarska/comp_jakov_ramljak.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_jakov_ramljak_back.jpg",
+    "displayName": "Jakov \"rami\" Ramljak",
+    "quote": "Obranio gamedev"
+  },
+  {
+    "firstName": "Tadija",
+    "lastName": "Skugor",
+    "photo1": "/static/photos/2025/racunarska/comp_tadija_skugor.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_tadija_skugor_back.jpg",
+    "displayName": "Tadija Škugor",
+    "quote": "\"Windows > Linux\""
+  },
+  {
+    "firstName": "Antonio",
+    "lastName": "Valek",
+    "photo1": "/static/photos/2025/racunarska/comp_antonio_valek.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_antonio_valek_back.jpg",
+    "displayName": "Antonio Valek",
+    "quote": "Police steady watchin' me, every day they clockin' me"
+  },
+  {
+    "firstName": "Leonard",
+    "lastName": "Zadro",
+    "photo1": "/static/photos/2025/racunarska/comp_leonard_zadro.jpg",
+    "photo2": "/static/photos/2025/racunarska/comp_leonard_zadro_back.jpg",
+    "displayName": "leo",
+    "quote": "when ksat"
+  }
+]

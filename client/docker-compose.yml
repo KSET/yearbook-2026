@@ -1,8 +1,17 @@
+# Server setup: the static site is built into an nginx image (see Dockerfile) and
+# Traefik routes yearbook.kset.org to it on port 80. No ports are published on the
+# host and no backend/uwsgi container is needed anymore.
+#
+#   docker compose up -d --build
+#
+# For local testing on http://localhost:3000 use the local override:
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
 services:
-  yearbook:
+  nginx:
     build:
       context: .
       dockerfile: Dockerfile
-    ports:
-      - "3000:80"
-    restart: unless-stopped
+    restart: always
+    labels:
+      - 'traefik.enable=true'
+      - 'DomainName=yearbook.kset.org'

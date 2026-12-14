@@ -1,0 +1,104 @@
+[
+  {
+    "firstName": "Pijandure",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/pijandure/pi_sekcijska.jpg",
+    "anchorHolder": "pijandure-sekcija"
+  },
+  {
+    "firstName": "Luka",
+    "lastName": "Buljeta",
+    "photo1": "/static/photos/2025/pijandure/pi_luka_buljeta.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_luka_buljeta_back.jpg",
+    "displayName": "Luka Buljeta",
+    "quote": "Ja apstinirao od alkohola do iduće fešte"
+  },
+  {
+    "firstName": "Lovro",
+    "lastName": "Bozicevic",
+    "photo1": "/static/photos/2025/pijandure/pi_lovro_bozicevic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_lovro_bozicevic_back.jpg",
+    "displayName": "Lovro Lonja Lojtran Božičević",
+    "quote": "\"Ova smorila planeta, 'ajde idemo na Mars\"\nP.I.J.A.N.D.U.R.E. 100% speedrun world record holder"
+  },
+  {
+    "firstName": "Milan",
+    "lastName": "Brkic",
+    "photo1": "/static/photos/2025/pijandure/pi_milan_brkic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_milan_brkic_back.jpg",
+    "displayName": "Milan Brkić",
+    "quote": "Voli obitelj svoju kao pivu na popustu iz Žabca"
+  },
+  {
+    "firstName": "Oleksii",
+    "lastName": "Chumakov",
+    "photo1": "/static/photos/2025/pijandure/pi_oleksii_chumakov.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_oleksii_chumakov_back.jpg",
+    "displayName": "Aleksej \"Agent SOA\" Čumakov",
+    "quote": "Еј, следећи пут пошаљи нам бољу ракију"
+  },
+  {
+    "firstName": "Marino",
+    "lastName": "Grbic",
+    "photo1": "/static/photos/2025/pijandure/pi_marino_grbic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_marino_grbic_back.jpg",
+    "displayName": "Marino Grbić",
+    "quote": "Bilo kuda debil svuda"
+  },
+  {
+    "firstName": "Dino",
+    "lastName": "Islamović",
+    "photo1": "/static/photos/2025/pijandure/pi_dino_islamovic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_dino_islamovic_back.jpg",
+    "displayName": "Dino Islamović",
+    "quote": "Creating shareholder value since 2004"
+  },
+  {
+    "firstName": "Ana",
+    "lastName": "Lukšić",
+    "photo1": "/static/photos/2025/pijandure/pi_ana_luksic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_ana_luksic_back.jpg",
+    "displayName": "Ana Lukšić",
+    "quote": "Najteže planine za popet su one iz kreveta."
+  },
+  {
+    "firstName": "Martin",
+    "lastName": "Petrović",
+    "photo1": "/static/photos/2025/pijandure/pi_martin_petrovic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_martin_petrovic_back.jpg",
+    "displayName": "Martin Petrović",
+    "quote": "Tko tu kome duva?!?!?!"
+  },
+  {
+    "firstName": "Nino",
+    "lastName": "Strcic",
+    "photo1": "/static/photos/2025/pijandure/pi_nino_strcic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_nino_strcic_back.jpg",
+    "displayName": "Nino Strčić",
+    "quote": "Ja sam uočljiv i agilan ko stol na samrti"
+  },
+  {
+    "firstName": "Jona",
+    "lastName": "Matsumoto Šegota",
+    "photo1": "/static/photos/2025/pijandure/pi_jona_matsumoto_segota.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_jona_matsumoto_segota_back.jpg",
+    "displayName": "Jona Matsumoto Šegota",
+    "quote": "Ako možeš naručit, nije prerano"
+  },
+  {
+    "firstName": "Mauricio",
+    "lastName": "Smit",
+    "photo1": "/static/photos/2025/pijandure/pi_mauricio_smit.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_mauricio_smit_back.jpg",
+    "displayName": "Marci",
+    "quote": "Piti ili ne piti, pitanje je..."
+  },
+  {
+    "firstName": "Lucija",
+    "lastName": "Tadic",
+    "photo1": "/static/photos/2025/pijandure/pi_lucija_tadic.jpg",
+    "photo2": "/static/photos/2025/pijandure/pi_lucija_tadic_back.jpg",
+    "displayName": "Lucija Tadić",
+    "quote": "Ma sedi dole, siso, nemoj da si vrisn'o, jer tvoju malu vozim s trista konja"
+  }
+]

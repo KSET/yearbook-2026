@@ -9,6 +9,8 @@
 				"compose",
 				"-f",
 				"client/docker-compose.yml",
+				"-f",
+				"client/docker-compose.local.yml",
 				"up",
 				"--build"
 			],

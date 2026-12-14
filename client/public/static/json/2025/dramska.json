@@ -1,0 +1,88 @@
+[
+  {
+    "firstName": "Dramska",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/dramska/dramska_sekcijska.jpg",
+    "anchorHolder": "dramska-sekcija"
+  },
+  {
+    "firstName": "Mislav",
+    "lastName": "Tokic",
+    "photo1": "/static/photos/2025/dramska/dramska_mislav_tokic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_mislav_tokic_back.jpg",
+    "displayName": "Mislav \"Židov\" Tokić",
+    "quote": "Boj ne bije svijetlo oružje, već boj bije srce u junaka"
+  },
+  {
+    "firstName": "Sara",
+    "lastName": "Anicic",
+    "photo1": "/static/photos/2025/dramska/dramska_sara_anicic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_sara_anicic_back.jpg",
+    "displayName": "Sara Anicic I. od svog imena",
+    "quote": "Kamera je nekome majka, a nekome maćeha!"
+  },
+  {
+    "firstName": "Tomislav",
+    "lastName": "Barac",
+    "photo1": "/static/photos/2025/dramska/dramska_tomislav_barac.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_tomislav_barac_back.jpg",
+    "displayName": "Tomislav Barać/Tomo",
+    "quote": "Baš nemaš osjećaja za feeling"
+  },
+  {
+    "firstName": "Jurica",
+    "lastName": "Botic",
+    "photo1": "/static/photos/2025/dramska/dramska_jurica_botic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_jurica_botic_back.jpg",
+    "displayName": "Jurica Botić",
+    "quote": "U biljaru uvijek prvo ubacim crnu. I u životu, otprilike isto."
+  },
+  {
+    "firstName": "Josipa",
+    "lastName": "Ivezic",
+    "photo1": "/static/photos/2025/dramska/dramska_josipa_ivezic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_josipa_ivezic_back.jpg",
+    "displayName": "Josipa Ivezić",
+    "quote": "Orange is The New Black"
+  },
+  {
+    "firstName": "Ozana",
+    "lastName": "Jaksic",
+    "photo1": "/static/photos/2025/dramska/dramska_ozana_jaksic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_ozana_jaksic_back.jpg",
+    "displayName": "Ozi <3",
+    "quote": "…ja Konstantin Stanislavski glumac, ja se pripremam."
+  },
+  {
+    "firstName": "Sebastijan",
+    "lastName": "Kopsejak",
+    "photo1": "/static/photos/2025/dramska/dramska_sebastijan_kopsejak.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_sebastijan_kopsejak_back.jpg",
+    "displayName": "Sebastijan Kopsejak, Sebo, Kopsi, Sebi, Seba, Seb, Seba Beba",
+    "quote": "Čovjek je društveno biće"
+  },
+  {
+    "firstName": "Gabrijel",
+    "lastName": "Krizmanic",
+    "photo1": "/static/photos/2025/dramska/dramska_gabrijel_krizmanic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_gabrijel_krizmanic_back.jpg",
+    "displayName": "Gabrijel Krizmanić",
+    "quote": "Jesam masa liče, al' su bajo brzi prsti, prsti"
+  },
+  {
+    "firstName": "Klara",
+    "lastName": "Plavsic",
+    "photo1": "/static/photos/2025/dramska/dramska_klara_plavsic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_klara_plavsic_back.jpg",
+    "displayName": "Klara Plavšić",
+    "quote": "U slobodno vrijeme otvaram mikrofone."
+  },
+  {
+    "firstName": "Ozana",
+    "lastName": "Tomljanovic",
+    "photo1": "/static/photos/2025/dramska/dramska_ozana_tomljanovic.jpg",
+    "photo2": "/static/photos/2025/dramska/dramska_ozana_tomljanovic_back.jpg",
+    "displayName": "Osbourne",
+    "quote": "Ja sam uvijek u pravu, osim kad nisam"
+  }
+]

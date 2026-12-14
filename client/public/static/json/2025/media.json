@@ -1,0 +1,112 @@
+[
+  {
+    "firstName": "Media",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/media/media_sekcijska.jpg",
+    "anchorHolder": "media-sekcija"
+  },
+  {
+    "firstName": "Filip",
+    "lastName": "Srdic",
+    "photo1": "/static/photos/2025/media/media_filip_srdic.jpg",
+    "photo2": "/static/photos/2025/media/media_filip_srdic_back.jpg",
+    "displayName": "Filip Srdić - FS",
+    "quote": "Maa.. vidjet će se u printu"
+  },
+  {
+    "firstName": "Franka",
+    "lastName": "Bijukovic",
+    "photo1": "/static/photos/2025/media/media_franka_bijukovic.jpg",
+    "photo2": "/static/photos/2025/media/media_franka_bijukovic_back.jpg",
+    "displayName": "Frane",
+    "quote": "HŽV"
+  },
+  {
+    "firstName": "Petra",
+    "lastName": "Butkovic",
+    "photo1": "/static/photos/2025/media/media_petra_butkovic.jpg",
+    "photo2": "/static/photos/2025/media/media_petra_butkovic_back.jpg",
+    "displayName": "Petra Butković",
+    "quote": "What, like it's hard?"
+  },
+  {
+    "firstName": "Marta",
+    "lastName": "Cekic",
+    "photo1": "/static/photos/2025/media/media_marta_cekic.jpg",
+    "photo2": "/static/photos/2025/media/media_marta_cekic_back.jpg",
+    "displayName": "Marta Cekić",
+    "quote": "HIMYM s2 ep21 18:56"
+  },
+  {
+    "firstName": "Mislav",
+    "lastName": "Cifrek",
+    "photo1": "/static/photos/2025/media/media_mislav_cifrek.jpg",
+    "photo2": "/static/photos/2025/media/media_mislav_cifrek_back.jpg",
+    "displayName": "Mislav Cifrek",
+    "quote": "Kad su ti radili novu osobnu, jesu ti bušili staru?"
+  },
+  {
+    "firstName": "Michelle",
+    "lastName": "Glibota",
+    "photo1": "/static/photos/2025/media/media_michelle_glibota.jpg",
+    "photo2": "/static/photos/2025/media/media_michelle_glibota_back.jpg",
+    "displayName": "michelle glibota",
+    "quote": "Lipo moje makarsko more,\nNeću te zaboravit moć'\nJer su tvoje najlipše zore,\nJer je tvoja najlipša noć"
+  },
+  {
+    "firstName": "Lorena",
+    "lastName": "Ivanisevic",
+    "photo1": "/static/photos/2025/media/media_lorena_ivanisevic.jpg",
+    "photo2": "/static/photos/2025/media/media_lorena_ivanisevic_back.jpg",
+    "displayName": "lor",
+    "quote": "sad sam bre otvorila oci"
+  },
+  {
+    "firstName": "Maja",
+    "lastName": "Ivosevic",
+    "photo1": "/static/photos/2025/media/media_maja_ivosevic.jpg",
+    "photo2": "/static/photos/2025/media/media_maja_ivosevic_back.jpg",
+    "displayName": "Maja Zmaja Ivošević",
+    "quote": "This girl is the nastiest skank bitch I've ever met! Do NOT trust her! She is a fugly slut!!!"
+  },
+  {
+    "firstName": "Lucija",
+    "lastName": "Kordic",
+    "photo1": "/static/photos/2025/media/media_lucija_kordic.jpg",
+    "photo2": "/static/photos/2025/media/media_lucija_kordic_back.jpg",
+    "displayName": "luce",
+    "quote": "jednom nogom u grobu, drugom na kori od banane"
+  },
+  {
+    "firstName": "Zoe",
+    "lastName": "Lisak",
+    "photo1": "/static/photos/2025/media/media_zoe_lisak.jpg",
+    "photo2": "/static/photos/2025/media/media_zoe_lisak_back.jpg",
+    "displayName": "Zoe Lisak",
+    "quote": "Svačijoj auri se može dodijeliti jedna životinja i jedno voće i nitko me ne može uvjeriti suprotno."
+  },
+  {
+    "firstName": "Ela",
+    "lastName": "Marasovic",
+    "photo1": "/static/photos/2025/media/media_ela_marasovic.jpg",
+    "photo2": "/static/photos/2025/media/media_ela_marasovic_back.jpg",
+    "displayName": "ela",
+    "quote": "ko se lača mati , ovaj ko se mača lati taj i e.."
+  },
+  {
+    "firstName": "Katarina",
+    "lastName": "Pesic",
+    "photo1": "/static/photos/2025/media/media_katarina_pesic.jpg",
+    "photo2": "/static/photos/2025/media/media_katarina_pesic_back.jpg",
+    "displayName": "kate",
+    "quote": "znam da sam uspila kad mi kažu da izgledam kao učiteljica likovnog"
+  },
+  {
+    "firstName": "Marija",
+    "lastName": "Zvan",
+    "photo1": "/static/photos/2025/media/media_marija_zvan.jpg",
+    "photo2": "/static/photos/2025/media/media_marija_zvan_back.jpg",
+    "displayName": "Marija Žvan",
+    "quote": "Ko nije probo, nije se ni usro."
+  }
+]

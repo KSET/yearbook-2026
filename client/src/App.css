@@ -393,6 +393,11 @@ img.member {
   background-color: #000;
 }
 
+/* 2025: name + quote over the photo, same style as older years but a bit more see-through */
+.flip-caption {
+  background: rgba(0, 0, 0, 0.45);
+}
+
 .flip-back {
   background-color: #000;
   transform: rotateY(180deg);

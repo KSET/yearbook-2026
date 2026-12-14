@@ -16,6 +16,7 @@ const MANIFEST_URL = '/static/manifest.json';
 
 interface Manifest {
   years: string[];
+  sections: Record<string, string[]>;
 }
 
 interface GalleryPageProps {
@@ -75,6 +76,7 @@ function HomePage() {
 function App() {
   const [selectedYear, setSelectedYear] = useState<string | null>(null);
   const [years, setYears] = useState<string[]>([]);
+  const [sections, setSections] = useState<Record<string, string[]>>({});
 
   // Manifest se generira build/dev skriptom iz public/static/photos, pa ne treba backend
   useEffect(() => {
@@ -82,6 +84,7 @@ function App() {
       .then(res => res.json())
       .then((manifest: Manifest) => {
         setYears(manifest.years);
+        setSections(manifest.sections);
       })
       .catch(err => {
         console.error('Error fetching manifest:', err);
@@ -105,6 +108,7 @@ function App() {
       <div className="app-container bg-dark min-vh-100">
         <Navbar
           years={years}
+          sections={sections}
           onSelect={handleSelect}
           onHome={handleHome}
           selectedYear={selectedYear || undefined}

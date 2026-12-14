@@ -1,0 +1,128 @@
+[
+  {
+    "firstName": "Disco",
+    "lastName": "sekcija",
+    "photo": "/static/photos/2025/disco/disco_sekcijska.jpg",
+    "anchorHolder": "disco-sekcija"
+  },
+  {
+    "firstName": "Ena",
+    "lastName": "Dodig",
+    "photo1": "/static/photos/2025/disco/disco_ena_dodig.jpg",
+    "photo2": "/static/photos/2025/disco/disco_ena_dodig_back.jpg",
+    "displayName": "ena (dj zif)",
+    "quote": "Can you dig it like a poljoprivrednik?"
+  },
+  {
+    "firstName": "Martina",
+    "lastName": "Dadic",
+    "photo1": "/static/photos/2025/disco/disco_martina_dadic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_martina_dadic_back.jpg",
+    "displayName": "marty (swag)",
+    "quote": "Vratin sе u Split, kad ono opet Šibenik"
+  },
+  {
+    "firstName": "Dora",
+    "lastName": "Matija Antonina",
+    "photo1": "/static/photos/2025/disco/disco_dora_matija_antonina.jpg",
+    "photo2": "/static/photos/2025/disco/disco_dora_matija_antonina_back.jpg",
+    "displayName": "Dora Matija Antonina",
+    "quote": "Izvini liče, ali znaš da samo skupo nosim, Cavalli je na vratu i narkotici u torbi"
+  },
+  {
+    "firstName": "Tara",
+    "lastName": "Buic",
+    "photo1": "/static/photos/2025/disco/disco_tara_buic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_tara_buic_back.jpg",
+    "displayName": "Tara Buić / DJ tata",
+    "quote": "Knjižničarka danju, spodoba noću"
+  },
+  {
+    "firstName": "Antonio",
+    "lastName": "Damjanovic",
+    "photo1": "/static/photos/2025/disco/disco_antonio_damjanovic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_antonio_damjanovic_back.jpg",
+    "displayName": "Antonio Damjanović Toni",
+    "quote": "Život počinje u dvaes osmoj"
+  },
+  {
+    "firstName": "Vedran",
+    "lastName": "Delic",
+    "photo1": "/static/photos/2025/disco/disco_vedran_delic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_vedran_delic_back.jpg",
+    "displayName": "Vedran “zvizda” Delić",
+    "quote": "Ja i Kocka ne volimo čokolino"
+  },
+  {
+    "firstName": "Lovre",
+    "lastName": "Kolanovic",
+    "photo1": "/static/photos/2025/disco/disco_lovre_kolanovic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_lovre_kolanovic_back.jpg",
+    "displayName": "Lovre Kolanović \"Kocka\"",
+    "quote": "Kocka i ja*"
+  },
+  {
+    "firstName": "Ruben",
+    "lastName": "Finderle",
+    "photo1": "/static/photos/2025/disco/disco_ruben_finderle.jpg",
+    "photo2": "/static/photos/2025/disco/disco_ruben_finderle_back.jpg",
+    "displayName": "Ruben Finderle",
+    "quote": "Svakim danom sve sam dalje od Božjeg spasenja."
+  },
+  {
+    "firstName": "Fran",
+    "lastName": "Goreta",
+    "photo1": "/static/photos/2025/disco/disco_fran_goreta.jpg",
+    "photo2": "/static/photos/2025/disco/disco_fran_goreta_back.jpg",
+    "displayName": "Fran Goreta",
+    "quote": "Tu sam drugi puta"
+  },
+  {
+    "firstName": "Samuel",
+    "lastName": "Kisur",
+    "photo1": "/static/photos/2025/disco/disco_samuel_kisur.jpg",
+    "photo2": "/static/photos/2025/disco/disco_samuel_kisur_back.jpg",
+    "displayName": "Samuel \"DJ Gambit\" Kišur",
+    "quote": "Malo sam ožednio."
+  },
+  {
+    "firstName": "Petar",
+    "lastName": "Kuruc",
+    "photo1": "/static/photos/2025/disco/disco_petar_kuruc.jpg",
+    "photo2": "/static/photos/2025/disco/disco_petar_kuruc_back.jpg",
+    "displayName": "DJ Mrqua",
+    "quote": "raaawwwrr!"
+  },
+  {
+    "firstName": "Luka",
+    "lastName": "Penjin",
+    "photo1": "/static/photos/2025/disco/disco_luka_penjin.jpg",
+    "photo2": "/static/photos/2025/disco/disco_luka_penjin_back.jpg",
+    "displayName": "DJ leaq",
+    "quote": "HOLD ME NOW / I'M SIX FEET FROM THE EDGE AND I'M THINKING / MAYBE SIX FEET AIN'T SO FAR DOWN"
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Pirovic",
+    "photo1": "/static/photos/2025/disco/disco_elena_pirovic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_elena_pirovic_back.jpg",
+    "displayName": "Elena Pirović",
+    "quote": "Alo, gde je belo??"
+  },
+  {
+    "firstName": "Iskra",
+    "lastName": "Razum",
+    "photo1": "/static/photos/2025/disco/disco_iskra_razum.jpg",
+    "photo2": "/static/photos/2025/disco/disco_iskra_razum_back.jpg",
+    "displayName": "Iskra Razum, ISKRRQ",
+    "quote": "XD"
+  },
+  {
+    "firstName": "Eugen",
+    "lastName": "Vucelic",
+    "photo1": "/static/photos/2025/disco/disco_eugen_vucelic.jpg",
+    "photo2": "/static/photos/2025/disco/disco_eugen_vucelic_back.jpg",
+    "displayName": "Egz",
+    "quote": "Dupli agent"
+  }
+]
