@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 
 interface Member {
   firstName?: string;
@@ -27,7 +27,32 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
   // 2025 photos already carry everything, so no name/quote caption over them.
   const showCaption = year !== "2025";
 
+  // Swipe on phones: remember where the finger went down, decide on lift.
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const justSwiped = useRef(false);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touchStart.current = { x: t.clientX, y: t.clientY };
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStart.current;
+    touchStart.current = null;
+    if (!start) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    // Mostly sideways and far enough: change photo (left = next, right = previous)
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      justSwiped.current = true; // so the swipe does not also flip the card
+      setTimeout(() => { justSwiped.current = false; }, 400);
+      if (dx < 0) handleNext(); else handlePrevious();
+    }
+  };
+
   const toggleFlip = (index: number) => {
+    if (justSwiped.current) return;
     setFlippedCards(prev => {
       const newSet = new Set(prev);
       if (newSet.has(index)) {
@@ -67,7 +92,11 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
   }, [members.length]);
 
   return (
-    <div className="carousel-slide bg-dark">
+    <div
+      className="carousel-slide bg-dark"
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
       {/* Indicators */}
       <ol className="carousel-indicators">
         {members.map((_, index) => (
