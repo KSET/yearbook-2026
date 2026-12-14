@@ -78,7 +78,7 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #000;
+  background-color: #181818; /* same as the logo's own background, so no black bands around it */
   margin: 0;
   padding: 0;
 }
