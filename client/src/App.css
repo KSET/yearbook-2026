@@ -550,6 +550,8 @@ img.member {
   img.member {
     height: auto;
     max-height: 100%;
+    min-height: 0;
+    flex: 0 1 auto; /* shrinks so the caption still fits under it */
     object-position: top;
   }
 
@@ -574,7 +576,8 @@ img.member {
     object-position: top;
   }
 
-  .flip-front .carousel-caption {
+  /* every caption (2025 and older years) goes under the photo */
+  .carousel-item .carousel-caption {
     position: static;
     flex-shrink: 0;
     max-height: 45%;

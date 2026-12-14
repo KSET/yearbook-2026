@@ -148,7 +148,7 @@ const Gallery: React.FC<GalleryProps> = ({ members, year }) => {
                   src={member.photo}
                   alt={`${member.firstName} ${member.lastName}`}
                 />
-                {showCaption && <div className="carousel-caption d-none d-md-block member-caption">
+                {showCaption && <div className="carousel-caption member-caption">
                   <h2>{member.firstName} {member.lastName}</h2>
                   {member.quote && <h4>"{member.quote}"</h4>}
                   {member.mostLikely && <h5>{member.mostLikely}</h5>}
