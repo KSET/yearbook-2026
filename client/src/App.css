@@ -97,7 +97,7 @@ main {
   display: none;
   position: absolute;
   list-style: none !important;
-  background-color: white;
+  background-color: #2b3035;
   margin: 0 !important;
   padding: 0 !important;
   border-radius: 0;
@@ -124,8 +124,8 @@ main {
   position: absolute;
   left: 100%;
   top: 0;
-  background-color: white;
-  border-left: 1px solid #ddd;
+  background-color: #2b3035;
+  border-left: 1px solid #3d434a;
   z-index: 10002;
 }
 
@@ -137,7 +137,7 @@ main {
   display: block;
   width: 100%;
   padding: 10px 20px;
-  color: #212529 !important;
+  color: rgba(255, 255, 255, 0.85) !important;
   background: none;
   border: 0;
   cursor: pointer;
@@ -146,7 +146,8 @@ main {
 }
 
 .dropdown-item:hover {
-  background-color: #e9ecef;
+  background-color: #3d434a;
+  color: darkorange !important;
 }
 
 .dropdown-toggle::after {
@@ -175,6 +176,71 @@ main {
 .navbar-brand {
   color: rgba(255, 255, 255, 0.9);
   font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.nav-link,
+.navbar-text {
+  white-space: nowrap;
+}
+
+.navbar-collapse {
+  min-width: 0;
+}
+
+.navbar-nav {
+  flex-shrink: 0;
+}
+
+/* Sections of the selected year: take the free space; Navbar.tsx hides the whole row
+   when not every section fits */
+.navbar-nav.year-sections {
+  flex: 1 1000 auto; /* gives up its room long before the copyright does */
+  min-width: 0;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.navbar-nav.navbar-copyright {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  justify-content: flex-start; /* overflow must go right, or it can't be measured */
+  margin-left: auto;
+  padding-left: 1rem;
+}
+
+/* --- PHONES: brand + Generacije only, sections open below the year instead of off-screen --- */
+@media (max-width: 767px) {
+  .hide-mobile {
+    display: none !important;
+  }
+
+  .navbar-collapse {
+    justify-content: flex-end;
+  }
+
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .nav-item.dropdown > .dropdown-menu {
+    left: auto;
+    right: 0;
+    max-height: calc(100vh - 56px);
+    overflow-y: auto;
+  }
+
+  .dropdown-menu .submenu {
+    position: static;
+    border-left: none;
+    box-shadow: none;
+    background-color: #212529;
+  }
+
+  .submenu .dropdown-item {
+    padding-left: 36px;
+  }
 }
 
 .navbar-text {
